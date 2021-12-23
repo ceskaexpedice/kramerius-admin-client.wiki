@@ -1,1 +1,1 @@
-Welcome to the kramerius-admin-client wiki!
+Administrátorské rozhraní Krameria 7.
