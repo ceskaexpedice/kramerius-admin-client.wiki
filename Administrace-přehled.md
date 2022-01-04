@@ -46,7 +46,7 @@ Přehled objektů zařazených do Sbírky
 ### Repozitář
 Záložka obsahující operace nad depozitářem Krameria jako jsou Importy, Exporty a Hromadné úpravy
 
-<img width="1146" alt="repozitar" src="https://user-images.githubusercontent.com/6432774/148081176-37b5c535-021c-4f54-80f4-cf597f2251a2.png" width=50% height=50%>
+<img alt="repozitar" src="https://user-images.githubusercontent.com/6432774/148081176-37b5c535-021c-4f54-80f4-cf597f2251a2.png" width=50% height=50%>
 
 
 
