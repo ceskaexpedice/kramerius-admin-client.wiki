@@ -69,6 +69,16 @@ server {
   }
 }
 ```
+## Build
+### Produkční build
+`npm run build`
+
+Vytvoří instalační soubory v adresáři _dist_.
+
+### Lokální build
+`npm run start`
+
+Spustí _ng serve_ na portu 4321.
 
 
 
