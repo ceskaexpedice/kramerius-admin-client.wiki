@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-admin-client/releases/download/v1.1.0/kramerius-admin-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-admin-client/releases/download/v1.1.8/kramerius-admin-client.zip)
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro administrátorské rozhraní.
 
 ## Konfigurace
@@ -11,19 +11,30 @@ Ve složce `/assets/` vytvořte složku `shared`, kde budete mít všechny vlast
 
 ### globals.js
 
-    userClientBaseUrl: 'https://k7.inovatika.dev',
-    coreBaseUrl: 'https://k7.inovatika.dev/search/'
-
 V souboru u `/assets/shared/globals.js` nastavte proměnné
-1. **APP_GLOBAL.userClientBaseUrl** url uživatelského rozhraní Krameria, např. https://k7.inovatika.dev
-2. **APP_GLOBAL.coreBaseUrl** url jádra Krameria, např. 'https://k7.inovatika.dev/search/
+1. 
+
+1. **APP_GLOBAL.userClientBaseUrl** url uživatelského rozhraní Krameria, např. 'https://k7.inovatika.dev'
+2. **APP_GLOBAL.coreBaseUrl** url jádra Krameria, např. 'https://k7.inovatika.dev/search'
+3. **APP_GLOBAL.deployPath** cesta k aplikaci, pokud není přímo na doméně. Např. '/admin' pokud je aplikace na 'https://k7.inovatika.dev/admin'
+4. **APP_GLOBAL.keycloak** konfigurace keycloaku
+    1. **APP_GLOBAL.keycloak.baseUrl** url s instalací keycloaku
+    2. **APP_GLOBAL.keycloak.secret** secret pro keycloak
+    3. **APP_GLOBAL.keycloak.clientId** clientId pro keycloak
+
 
 ### Příklad konfigurace
 
 ```
 var APP_GLOBAL = {
     userClientBaseUrl: 'https://k7.inovatika.dev',
-    coreBaseUrl: 'https://k7.inovatika.dev/search/'
+    coreBaseUrl: 'https://k7.inovatika.dev/search',
+    deployPath: '',
+    keycloak: {
+         baseUrl: 'https://k7.inovatika.dev/auth',
+         secret: 'XYZ',
+         clientId: 'krameriusClient'
+    }
 }
 ```
 
