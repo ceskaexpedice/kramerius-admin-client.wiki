@@ -1,7 +1,7 @@
 # Instalace a konfigurace
 
 ## Instalace
-1. Stáhněte zip archiv kramerius-admin-VERZE.zip ze [stránky s releasy](https://github.com/ceskaexpedice/kramerius-admin-client/releases)
+1. Stáhněte zip archiv _kramerius-admin-VERZE.zip_ ze [stránky s releasy](https://github.com/ceskaexpedice/kramerius-admin-client/releases)
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro administrátorské rozhraní.
 
 ## Konfigurace
