@@ -33,9 +33,47 @@ var APP_GLOBAL = {
          baseUrl: 'https://k7.inovatika.dev/auth',
          secret: 'XYZ',
          clientId: 'krameriusClient'
-    }
+    },
+
+    homeDashboard: [
+                {
+                        type: "object",
+                        hidden: true,
+                },
+                {
+                        type: "collections",
+                        hidden: false,
+                },
+                {
+                        type: "indexing",
+                        subtype: "object",
+                        hidden: false
+                },
+                {
+                        type: "indexing",
+                        subtype: "model",
+                        hidden: false
+                },
+                {
+                        type: "repository",
+                        subtype: "repository-management",
+                        hidden: false
+                },
+                {
+                        type: "repository",
+                        subtype: "bulk-data-editing",
+                        hidden: false
+                },
+                {
+                        type: "repository",
+                        subtype: "statistics",
+                        hidden: false
+                }
+        ]
+
 }
 ```
+
 
 ## Konfigurace web serveru
 Je potřeba přesměrovat všechny requesty na neexistující stránky na stránku /index.html (aplikace se ve skutečnosti skládá pouze z této jediné stránky).
