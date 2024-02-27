@@ -17,7 +17,19 @@ Přehled procesů umožnuje filtrování na základě Stavu, Vlastníka a datum�
 
 
 ### Sbírky
-Vytváření a správa sbírek je součástí Administrace. Zařazování dokumentů do Sbírky probíhá na základě oprávnění uživatele v klientovi Krameria, kde je možné vyhledané dokumenty jednotlivě nebo hromadně zařadit do sbírky.
+Vytváření a správa sbírek je součástí Administrace. Zařazování dokumentů do Sbírky probíhá na základě oprávnění uživatele v klientovi Krameria, kde je 
+možné vyhledané dokumenty jednotlivě nebo hromadně zařadit do sbírky.
+
+Základní obrazovka pro seznam sbírek vypadá následovně: 
+![image](https://github.com/ceskaexpedice/kramerius-admin-client/assets/675753/2ab483de-cacd-44aa-873b-e421b2a6e7b0)
+
+Obsahuje seznam všech vytvořených sbírek. Každá řádka obsahuje link na editaci sbírky, popis, datum vytvoření a datum poslední úpravy a ikonu, která slouží jako proklik pro editaci práv sbírek. 
+
+Klikem na název se dostaneme do editace sbírky: 
+
+![image](https://github.com/ceskaexpedice/kramerius-admin-client/assets/675753/ca13cf4a-5011-4c0f-b0ee-e77a42f503fe)
+
+
 
 Přehled sbírek zadaných v systému
 
