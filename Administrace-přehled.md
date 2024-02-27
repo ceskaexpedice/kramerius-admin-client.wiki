@@ -30,6 +30,11 @@ Klikem na název se dostaneme do editace sbírky:
 ![image](https://github.com/ceskaexpedice/kramerius-admin-client/assets/675753/ca13cf4a-5011-4c0f-b0ee-e77a42f503fe)
 
 
+![image](https://github.com/ceskaexpedice/kramerius-admin-client/assets/675753/56f606b3-8ae1-45e3-af1d-299ca877aad9)
+
+![image](https://github.com/ceskaexpedice/kramerius-admin-client/assets/675753/1fd5ea01-8c81-4c8f-8a60-64851b521bdc)
+
+
 
 Přehled sbírek zadaných v systému
 
