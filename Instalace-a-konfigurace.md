@@ -30,12 +30,9 @@ var APP_GLOBAL = {
     coreBaseUrl: 'https://k7.inovatika.dev/search',
     deployPath: '',
     keycloak: {
-         baseUrl: 'https://k7.inovatika.dev/auth',
-         secret: 'XYZ',
          clientId: 'krameriusClient',
-         loginUrl: 'https://<keycloak_server>/realms/kramerius/protocol/openid-connect/auth?client_id=krameriusClient&response_type=code',
-	 logoutUrl: 'https://<keycloak_server>/realms/kramerius/protocol/openid-connect/logout' 
-
+         loginType: 'form' |  'idp' |  'all'
+ 
     },
 
     homeDashboard: [
