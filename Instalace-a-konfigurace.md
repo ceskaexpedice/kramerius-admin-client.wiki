@@ -34,6 +34,20 @@ var APP_GLOBAL = {
          loginType: 'form' |  'idp' |  'all'
  
     },
+    // nastaveni pro proarc
+    proarc: [
+                {
+                        name: "Produkce",
+                        domain: "https://proarc-master.domena.com",
+                        krameriusInstance: "kramerius7"
+                },
+                {
+                        name: "Testovací",
+                        domain: "https://proarc-test.domena.com",
+                        krameriusInstance: "kramerius7"
+                }
+        ],
+
 
     homeDashboard: [
                 {
