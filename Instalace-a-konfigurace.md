@@ -47,6 +47,14 @@ var APP_GLOBAL = {
                         krameriusInstance: "kramerius7"
                 }
         ],
+        // Nastaveni pro ALTO editor (funguje až od verze 1.5.0)
+        altoeditor: [
+		{
+			name: "ALTO editor",
+			domain: "https://altoeditor.domena.com",
+		}
+	],
+
 
 
     homeDashboard: [
